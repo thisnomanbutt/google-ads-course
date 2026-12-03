@@ -35,6 +35,16 @@
   ],
   "entries": [
     {
+      "id": "google-ads-2026-12-02-0",
+      "date": "2026-12-02",
+      "type": "news",
+      "source": "Google Ads",
+      "title": "6 tips to stay safe online and spot modern advertising scams",
+      "body": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_copy.max-600x600.format-webp.webp\">Learn how to spot scam ads, verify advertisers’ identities, and outsmart bad actors with these online safety tips from Google.",
+      "url": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
+      "live": true
+    },
+    {
       "id": "search-2026-12-01-0",
       "date": "2026-12-01",
       "type": "news",
@@ -55,7 +65,7 @@
       "live": true
     },
     {
-      "id": "google-ads-2026-11-30-0",
+      "id": "google-ads-2026-11-30-1",
       "date": "2026-11-30",
       "type": "news",
       "source": "Google Ads",
@@ -65,7 +75,7 @@
       "live": true
     },
     {
-      "id": "google-ads-2026-11-19-1",
+      "id": "google-ads-2026-11-19-2",
       "date": "2026-11-19",
       "type": "news",
       "source": "Google Ads",
@@ -75,7 +85,7 @@
       "live": true
     },
     {
-      "id": "google-ads-2026-11-18-2",
+      "id": "google-ads-2026-11-18-3",
       "date": "2026-11-18",
       "type": "news",
       "source": "Google Ads",
@@ -95,7 +105,7 @@
       "live": true
     },
     {
-      "id": "google-ads-2026-11-16-3",
+      "id": "google-ads-2026-11-16-4",
       "date": "2026-11-16",
       "type": "news",
       "source": "Google Ads",
@@ -115,7 +125,7 @@
       "live": true
     },
     {
-      "id": "google-ads-2026-11-12-4",
+      "id": "google-ads-2026-11-12-5",
       "date": "2026-11-12",
       "type": "news",
       "source": "Google Ads",
@@ -145,7 +155,7 @@
       "live": true
     },
     {
-      "id": "google-ads-2026-11-09-5",
+      "id": "google-ads-2026-11-09-6",
       "date": "2026-11-09",
       "type": "news",
       "source": "Google Ads",
@@ -205,23 +215,13 @@
       "live": true
     },
     {
-      "id": "google-ads-2026-10-28-6",
+      "id": "google-ads-2026-10-28-7",
       "date": "2026-10-28",
       "type": "news",
       "source": "Google Ads",
       "title": "Ads in AI Mode expand to new markets.",
       "body": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ai_mode_global_ads_hero.max-600x600.format-webp.webp\">Google is expanding AI Mode ads to 10 new countries, including Canada and India. See how these relevant sponsored results improve your search experience.",
       "url": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
-      "live": true
-    },
-    {
-      "id": "google-ads-2026-10-28-7",
-      "date": "2026-10-28",
-      "type": "news",
-      "source": "Google Ads",
-      "title": "Adapt your ad strategy to meet the way people search today.",
-      "body": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2E7_YT_thumbnail.max-600x600.format-webp.webp\">Google's Ads Decoded podcast tells you how to make smarter marketing decisions using the latest data on how consumers search.",
-      "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-search-data/",
       "live": true
     },
     {
@@ -422,7 +422,7 @@
       }
     }
   ],
-  "updated": "2026-12-01T23:26:55.545Z",
+  "updated": "2026-12-03T04:35:14.340Z",
   "feeds": [
     {
       "source": "Google Ads",
