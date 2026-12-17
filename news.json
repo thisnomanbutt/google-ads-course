@@ -35,7 +35,27 @@
   ],
   "entries": [
     {
-      "id": "google-ads-2026-12-10-0",
+      "id": "google-ads-2026-12-16-0",
+      "date": "2026-12-16",
+      "type": "news",
+      "source": "Google Ads",
+      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+      "body": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp\">In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
+      "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+      "live": true
+    },
+    {
+      "id": "marketing-platform-2026-12-16-0",
+      "date": "2026-12-16",
+      "type": "news",
+      "source": "Marketing Platform",
+      "title": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
+      "body": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/0118-GMPWrapped_16x9-Frame01.max-600x600.format-webp.webp\">Boost campaign ROI with 2026 Google Marketing Platform launches, including Commerce Media Suite and Gemini tools. See what's new.",
+      "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+      "live": true
+    },
+    {
+      "id": "google-ads-2026-12-10-1",
       "date": "2026-12-10",
       "type": "news",
       "source": "Google Ads",
@@ -45,7 +65,7 @@
       "live": true
     },
     {
-      "id": "google-ads-2026-12-10-1",
+      "id": "google-ads-2026-12-10-2",
       "date": "2026-12-10",
       "type": "news",
       "source": "Google Ads",
@@ -65,7 +85,7 @@
       "live": true
     },
     {
-      "id": "google-ads-2026-12-08-2",
+      "id": "google-ads-2026-12-08-3",
       "date": "2026-12-08",
       "type": "news",
       "source": "Google Ads",
@@ -75,7 +95,7 @@
       "live": true
     },
     {
-      "id": "marketing-platform-2026-12-08-0",
+      "id": "marketing-platform-2026-12-08-1",
       "date": "2026-12-08",
       "type": "news",
       "source": "Marketing Platform",
@@ -85,7 +105,7 @@
       "live": true
     },
     {
-      "id": "google-ads-2026-12-03-3",
+      "id": "google-ads-2026-12-03-4",
       "date": "2026-12-03",
       "type": "news",
       "source": "Google Ads",
@@ -95,7 +115,7 @@
       "live": true
     },
     {
-      "id": "google-ads-2026-12-02-4",
+      "id": "google-ads-2026-12-02-5",
       "date": "2026-12-02",
       "type": "news",
       "source": "Google Ads",
@@ -125,7 +145,7 @@
       "live": true
     },
     {
-      "id": "google-ads-2026-11-30-5",
+      "id": "google-ads-2026-11-30-6",
       "date": "2026-11-30",
       "type": "news",
       "source": "Google Ads",
@@ -135,7 +155,7 @@
       "live": true
     },
     {
-      "id": "google-ads-2026-11-19-6",
+      "id": "google-ads-2026-11-19-7",
       "date": "2026-11-19",
       "type": "news",
       "source": "Google Ads",
@@ -145,17 +165,7 @@
       "live": true
     },
     {
-      "id": "google-ads-2026-11-18-7",
-      "date": "2026-11-18",
-      "type": "news",
-      "source": "Google Ads",
-      "title": "Win the holiday shopping season with November’s Demand Gen Drop.",
-      "body": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_November_2026.max-600x600.format-webp.webp\">Take advantage of the holiday peak with YouTube’s November Demand Gen Drop.",
-      "url": "https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/",
-      "live": true
-    },
-    {
-      "id": "marketing-platform-2026-11-18-1",
+      "id": "marketing-platform-2026-11-18-2",
       "date": "2026-11-18",
       "type": "news",
       "source": "Marketing Platform",
@@ -245,7 +255,7 @@
       "live": true
     },
     {
-      "id": "marketing-platform-2026-10-22-2",
+      "id": "marketing-platform-2026-10-22-3",
       "date": "2026-10-22",
       "type": "news",
       "source": "Marketing Platform",
@@ -255,7 +265,7 @@
       "live": true
     },
     {
-      "id": "marketing-platform-2026-09-28-3",
+      "id": "marketing-platform-2026-09-28-4",
       "date": "2026-09-28",
       "type": "news",
       "source": "Marketing Platform",
@@ -265,23 +275,13 @@
       "live": true
     },
     {
-      "id": "marketing-platform-2026-09-10-4",
+      "id": "marketing-platform-2026-09-10-5",
       "date": "2026-09-10",
       "type": "news",
       "source": "Marketing Platform",
       "title": "Drive profitable growth with new data and measurement tools",
       "body": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Header_EnnLoZX.max-600x600.format-webp.webp\">New capabilities across our measurement suite can help you make better, faster decisions that drive business growth.",
       "url": "https://blog.google/products/ads-commerce/data-strength-updates/",
-      "live": true
-    },
-    {
-      "id": "marketing-platform-2026-08-10-5",
-      "date": "2026-08-10",
-      "type": "news",
-      "source": "Marketing Platform",
-      "title": "Evolve your marketing with new AI tools",
-      "body": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Advisor_Header.max-600x600.format-webp.webp\">Learn how new AI and agentic experiences across Google Ads and Google Analytics can simplify your marketing workflow.",
-      "url": "https://blog.google/products/ads-commerce/google-ads-analytics-ai-updates/",
       "live": true
     },
     {
@@ -422,7 +422,7 @@
       }
     }
   ],
-  "updated": "2026-12-16T15:47:33.768Z",
+  "updated": "2026-12-17T11:26:26.854Z",
   "feeds": [
     {
       "source": "Google Ads",
