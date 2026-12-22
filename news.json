@@ -35,6 +35,16 @@
   ],
   "entries": [
     {
+      "id": "marketing-platform-2026-12-21-0",
+      "date": "2026-12-21",
+      "type": "news",
+      "source": "Marketing Platform",
+      "title": "Spot market shifts faster with Google Trends in Ask Advisor.",
+      "body": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GA_AA_beta_social.max-600x600.format-webp.webp\">Spot market shifts using Google Trends in Ask Advisor in Google Analytics to analyze search interest metrics. See what's new.",
+      "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+      "live": true
+    },
+    {
       "id": "google-ads-2026-12-16-0",
       "date": "2026-12-16",
       "type": "news",
@@ -45,7 +55,7 @@
       "live": true
     },
     {
-      "id": "marketing-platform-2026-12-16-0",
+      "id": "marketing-platform-2026-12-16-1",
       "date": "2026-12-16",
       "type": "news",
       "source": "Marketing Platform",
@@ -95,7 +105,7 @@
       "live": true
     },
     {
-      "id": "marketing-platform-2026-12-08-1",
+      "id": "marketing-platform-2026-12-08-2",
       "date": "2026-12-08",
       "type": "news",
       "source": "Marketing Platform",
@@ -165,7 +175,7 @@
       "live": true
     },
     {
-      "id": "marketing-platform-2026-11-18-2",
+      "id": "marketing-platform-2026-11-18-3",
       "date": "2026-11-18",
       "type": "news",
       "source": "Marketing Platform",
@@ -255,7 +265,7 @@
       "live": true
     },
     {
-      "id": "marketing-platform-2026-10-22-3",
+      "id": "marketing-platform-2026-10-22-4",
       "date": "2026-10-22",
       "type": "news",
       "source": "Marketing Platform",
@@ -265,23 +275,13 @@
       "live": true
     },
     {
-      "id": "marketing-platform-2026-09-28-4",
+      "id": "marketing-platform-2026-09-28-5",
       "date": "2026-09-28",
       "type": "news",
       "source": "Marketing Platform",
       "title": "Introducing Vertical Video Unification with Display & Video 360.",
       "body": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Blog_-_Header.max-600x600.format-webp.webp\">Unify vertical video buys with Google Display & Video 360. See how Unilever boosted reach by 24% using Gemini-powered measurement. Get the details.",
       "url": "https://blog.google/products/marketingplatform/360/vertical-video-unification/",
-      "live": true
-    },
-    {
-      "id": "marketing-platform-2026-09-10-5",
-      "date": "2026-09-10",
-      "type": "news",
-      "source": "Marketing Platform",
-      "title": "Drive profitable growth with new data and measurement tools",
-      "body": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Header_EnnLoZX.max-600x600.format-webp.webp\">New capabilities across our measurement suite can help you make better, faster decisions that drive business growth.",
-      "url": "https://blog.google/products/ads-commerce/data-strength-updates/",
       "live": true
     },
     {
@@ -422,7 +422,7 @@
       }
     }
   ],
-  "updated": "2026-12-21T12:34:43.295Z",
+  "updated": "2026-12-22T12:24:14.118Z",
   "feeds": [
     {
       "source": "Google Ads",
