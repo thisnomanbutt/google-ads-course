@@ -22,6 +22,14 @@ printf '<script type="application/json" id="news-data">\n' >> "$OUT"
 sed 's|</script|<\\/script|g' news.json >> "$OUT"
 printf '\n</script>\n' >> "$OUT"
 
+# --- feature guides (Feature finder) ---
+for f in _build/features-[0-9].js; do
+  [ -f "$f" ] || continue
+  printf '<script>\n' >> "$OUT"
+  sed 's|</script|<\\/script|g' "$f" >> "$OUT"
+  printf '\n</script>\n' >> "$OUT"
+done
+
 # --- overview ---
 emit "README.md" "readme" "Overview" "0"
 

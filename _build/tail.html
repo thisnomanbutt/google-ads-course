@@ -498,7 +498,7 @@
         +   '<span>'+esc(MODULES[it.mod]||'')+'</span></div>'
         + '<h1>'+esc(it.title)+'</h1><div class="meta-row">'+chips+'</div></header>'
         + (missed.length ? warnHTML(missed, it) : '')
-        + md(body) + actionsHTML(it);
+        + md(body) + lessonFeatures(it.key) + actionsHTML(it);
       crumb.innerHTML = '<b>'+esc(it.num)+'</b> · Phase '+(ph?ph.n:'')+' · '+esc(it.title);
       buildPager(lessons, idx);
       if(has('done', it.key)){
@@ -727,13 +727,149 @@
   });
 
   /* ============================================================
+     FEATURE FINDER — where each feature lives, how to set it up
+     ============================================================ */
+  var FEATS = (window.FEATURES || []).filter(function(f){ return f && f.id; });
+  var FEAT_CATS = [], byNum = {}, FEAT_BY_LESSON = {}, featQuery = '', featCat = 'all';
+  lessons.forEach(function(l){ if(l.num) byNum[l.num] = l; });
+  FEATS.forEach(function(f){
+    if(FEAT_CATS.indexOf(f.cat) < 0) FEAT_CATS.push(f.cat);
+    (f.lessons || []).forEach(function(n){
+      var l = byNum[n]; if(!l) return;
+      (FEAT_BY_LESSON[l.key] = FEAT_BY_LESSON[l.key] || []).push(f);
+    });
+  });
+  function uniqTools(f){
+    return (f.where || []).map(function(w){ return w.tool; })
+      .filter(function(t, i, a){ return a.indexOf(t) === i; }).join(' · ');
+  }
+  function crumbsHTML(w){
+    var h = '<div class="crumbs"><span class="tool">' + esc(w.tool) + '</span>';
+    (w.path || []).forEach(function(s){ h += '<span class="sep">&rsaquo;</span><span class="stp">' + esc(s) + '</span>'; });
+    return h + '</div>';
+  }
+  function featBody(f, inLesson){
+    var h = '<div class="fbody">';
+    if(!inLesson){
+      h += '<h5>What it is</h5><p>' + esc(f.what) + '</p>';
+      h += '<h5>Why use it</h5><p>' + esc(f.why) + '</p>';
+    }
+    h += '<h5>Where to find it</h5>';
+    (f.where || []).forEach(function(w){ h += crumbsHTML(w); });
+    h += '<h5>How to set it up</h5><ol>';
+    (f.howto || []).forEach(function(s){ h += '<li>' + esc(s) + '</li>'; });
+    h += '</ol>';
+    if(f.results){
+      h += '<h5>' + esc(f.results.label) + '</h5><ul>';
+      f.results.steps.forEach(function(s){ h += '<li>' + esc(s) + '</li>'; });
+      h += '</ul>';
+    }
+    if(f.tips && f.tips.length){
+      h += '<h5>Good to know</h5><ul>';
+      f.tips.forEach(function(s){ h += '<li>' + esc(s) + '</li>'; });
+      h += '</ul>';
+    }
+    if(inLesson){
+      h += '<a class="featlink" href="#/finder/' + esc(f.id) + '">Open in the Feature finder &rarr;</a>';
+    } else {
+      var ls = (f.lessons || []).map(function(n){ return byNum[n]; }).filter(Boolean);
+      if(ls.length){
+        h += '<h5>Learn it in</h5><div class="flinks">';
+        ls.forEach(function(l){ h += '<a href="#/' + l.key + '"><span class="c">' + esc(l.num) + '</span>' + esc(l.title) + '</a>'; });
+        h += '</div>';
+      }
+    }
+    return h + '</div>';
+  }
+  function featCard(f, open, inLesson){
+    return '<details class="feat"' + (inLesson ? '' : ' id="feat-' + esc(f.id) + '"') + (open ? ' open' : '') + '><summary>'
+      + '<span class="fn">' + esc(f.name) + '</span>'
+      + '<span class="fc">' + esc(inLesson ? uniqTools(f) : f.cat) + '</span>'
+      + '<span class="fw">' + esc(inLesson ? f.what : uniqTools(f)) + '</span>'
+      + '</summary>' + featBody(f, inLesson) + '</details>';
+  }
+  function featMatches(f){
+    if(featCat !== 'all' && f.cat !== featCat) return false;
+    if(!featQuery) return true;
+    var hay = [f.name, f.what, f.why, f.cat].concat(f.aka || [])
+      .concat((f.where || []).map(function(w){ return w.tool + ' ' + (w.path || []).join(' '); }))
+      .join(' ').toLowerCase();
+    return featQuery.split(/\s+/).every(function(t){ return hay.indexOf(t) > -1; });
+  }
+  function renderFeatList(openId){
+    var box = $('featList'); if(!box) return;
+    var list = FEATS.filter(featMatches), h = '';
+    if(!list.length){
+      h = '<div class="emptybox">Nothing matches. Try a shorter word, such as &ldquo;conversion&rdquo;, &ldquo;negative&rdquo; or &ldquo;budget&rdquo;.</div>';
+    } else if(featQuery || featCat !== 'all'){
+      list.forEach(function(f){ h += featCard(f, f.id === openId || list.length === 1, false); });
+    } else {
+      FEAT_CATS.forEach(function(c){
+        var fs = list.filter(function(f){ return f.cat === c; });
+        if(!fs.length) return;
+        h += '<section class="findsec"><h2 class="sec-h">' + esc(c) + ' &middot; ' + fs.length + '</h2>';
+        fs.forEach(function(f){ h += featCard(f, f.id === openId, false); });
+        h += '</section>';
+      });
+    }
+    box.innerHTML = h;
+    $('featCount').textContent = list.length + ' of ' + FEATS.length + ' features';
+  }
+  function renderFinder(openId){
+    currentItem = null;
+    if(openId){ featQuery = ''; featCat = 'all'; }
+    var h = '<h1>Feature finder</h1>';
+    h += '<p class="lede">Where each Google Ads feature lives, how to set it up and where to see its results. '
+      +  'Search for a feature, or for the task you want to do, such as &ldquo;negative keywords&rdquo; or &ldquo;enhanced conversions&rdquo;.</p>';
+    h += '<div class="findbar"><input id="featSearch" type="search" placeholder="Search features, e.g. conversion, sitelinks, budget" '
+      +  'aria-label="Search features" value="' + esc(featQuery) + '">';
+    h += '<div class="pills" id="featPills"><button class="pill' + (featCat === 'all' ? ' on' : '') + '" data-c="all" type="button">All</button>';
+    FEAT_CATS.forEach(function(c){
+      h += '<button class="pill' + (featCat === c ? ' on' : '') + '" data-c="' + esc(c) + '" type="button">' + esc(c) + '</button>';
+    });
+    h += '</div><div class="findcount" id="featCount"></div></div><div id="featList"></div>';
+    h += '<p class="findnote">Menus checked December 2026. Google renames and moves menu items often. If a label on your screen '
+      +  'differs, type the feature name into the search bar at the top of Google Ads: it jumps straight to any page. '
+      +  'Some features appear only for some accounts, countries or campaign types.</p>';
+    dash.innerHTML = h;
+    doc.hidden = true; dash.hidden = false;
+    pager.innerHTML = '';
+    crumb.textContent = 'Feature finder';
+    $('dashLink').classList.remove('on');
+    markActive('');
+    renderFeatList(openId);
+    var inp = $('featSearch');
+    inp.addEventListener('input', function(){ featQuery = inp.value.trim().toLowerCase(); renderFeatList(); });
+    $('featPills').addEventListener('click', function(e){
+      var c = e.target.closest && e.target.closest('.pill'); if(!c) return;
+      featCat = c.getAttribute('data-c');
+      Array.prototype.forEach.call(this.querySelectorAll('.pill'), function(b){ b.classList.toggle('on', b === c); });
+      renderFeatList();
+    });
+    if(openId){
+      var el = $('feat-' + openId);
+      if(el) setTimeout(function(){ el.scrollIntoView({block:'start'}); }, 0);
+    }
+  }
+  function lessonFeatures(key){
+    var fs = FEAT_BY_LESSON[key];
+    if(!fs || !fs.length) return '';
+    var h = '<section class="lessonfeats"><h2 class="sec-h">&#128205; Where to find it in Google Ads</h2>';
+    fs.forEach(function(f){ h += featCard(f, false, true); });
+    return h + '</section>';
+  }
+
+  /* ============================================================
      ROUTER + CHROME
      ============================================================ */
   function route(){
     var h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
-    if(!h || h === 'dashboard' || !byKey[h]) renderDash();
-    else renderItem(byKey[h]);
+    var isFind = (h === 'finder' || h.indexOf('finder/') === 0);
+    $('findLink').classList.toggle('on', isFind);
     window.scrollTo(0,0);
+    if(isFind) renderFinder(h.slice(7));
+    else if(!h || h === 'dashboard' || !byKey[h]) renderDash();
+    else renderItem(byKey[h]);
     closeRail(); closePanel();
   }
   window.addEventListener('hashchange', route);
