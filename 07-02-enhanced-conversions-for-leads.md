@@ -10,6 +10,16 @@ Enhanced Conversions for Web recovers lost online sales. **Enhanced Conversions 
 
 ---
 
+> 🆕 **Updated December 2026 — Enhanced conversions were simplified and moved to Data Manager.**
+>
+> - **One setting:** in 2026 Google combined enhanced conversions for web and enhanced conversions for leads into a **single enhanced conversions setting**. Existing users who accepted the customer data terms were migrated automatically. Google Ads now accepts user-provided data from your website tag, Data Manager and API connections at the same time. Where this lesson says to turn on enhanced conversions for leads separately, there is now just one switch.
+> - **Uploads through the API:** since **15 June 2026**, new offline conversion and enhanced conversions for leads integrations must use the **Data Manager API**, not the Google Ads API. Older integrations that were active before then kept access while they migrate. Google Ads API v26 removed the separate `enhanced_conversions_for_leads_enabled` field.
+> - CSV uploads, the Google tag and the Data Manager connections inside Google Ads are unaffected.
+>
+> The lesson's method (capture the email or phone at the form, match it later when the lead becomes a sale) is unchanged.
+
+---
+
 ## 🎯 What You Will Learn
 
 - The difference between Enhanced Conversions for Web and for Leads

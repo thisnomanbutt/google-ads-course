@@ -10,6 +10,12 @@ You met Customer Match as one audience type among many. This lesson treats first
 
 ---
 
+> 🆕 **Updated December 2026 — Where first-party data is uploaded has changed.**
+>
+> Customer Match, offline conversions and enhanced conversions now flow through **Data Manager** (in Google Ads) and the **Data Manager API** for new integrations (Lessons 6.7, 7.2 and 7.4). The strategy in this lesson is unchanged and matters more: AI Max, PMax and customer lifecycle goals all depend on the quality of the data you send.
+
+---
+
 ## 🎯 What You Will Learn
 
 - Why first-party data became the deciding factor

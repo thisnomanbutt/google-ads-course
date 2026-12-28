@@ -10,6 +10,16 @@ You know which strategy to choose. Now we look closely at the two you will use m
 
 ---
 
+> 🆕 **Updated December 2026 — The learning phase has been redefined.**
+>
+> Google now describes Smart Bidding learning as lasting **up to about 7 days**, and says that budget changes, target changes and most creative or targeting edits **no longer trigger** a new learning period. Large structural changes, such as a new bid strategy or a new conversion goal, still do.
+>
+> What has not changed: results in the first days after a change are noisy. Google's own December 2026 guidance is to **evaluate over two conversion cycles or two weeks, whichever is longer**, and to avoid stacking several target changes inside one cycle. Read "two weeks" in this lesson as the judging window rather than a technical learning period.
+>
+> Also from **17 August 2026**: in campaigns that are limited by budget, Target CPA and Target ROAS now aim to hit your target rather than beat it, spending the budget more fully. See Lesson 5.3.
+
+---
+
 ## 🎯 What You Will Learn
 
 - Exactly what Maximise Conversions does with your budget

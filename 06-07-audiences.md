@@ -10,6 +10,14 @@ You have built Shopping, PMax, Demand Gen, YouTube and Display. Audiences are th
 
 ---
 
+> 🆕 **Updated December 2026 — Customer Match uploads are moving to Data Manager.**
+>
+> - New Customer Match integrations through the Google Ads API were reported to stop being accepted from **1 April 2026**. New integrations use the **Data Manager API** or the Data Manager screen in Google Ads. Manual list uploads in the interface still work.
+> - In November 2026 Google was reported to stop requiring SHA-256 hashing of customer data in Data Manager, accepting encrypted data instead. Google's help pages still describe hashing as supported. Keep hashing unless your tool's documentation says otherwise.
+> - **Customer lifecycle goals** (new customer acquisition and retention) were reworked in 2026 and use your customer lists. A segmented, current customer list is worth even more than this lesson says.
+
+---
+
 ## 🎯 What You Will Learn
 
 - Every audience type Google offers, and what each is really for

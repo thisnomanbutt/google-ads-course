@@ -10,6 +10,17 @@ You learned how one auction works: Ad Rank, quality and thresholds. Now we zoom 
 
 ---
 
+> 🆕 **Updated December 2026 — Some campaign types in this lesson have changed.**
+>
+> - **Dynamic Search Ads** are being upgraded to **AI Max for Search**: new DSA creation closes around January 2027, and remaining DSA campaigns are upgraded automatically in February 2027 (Lesson 9.2).
+> - **Call-only ads** cannot be created since February 2026 and stop serving in February 2027. Use responsive search ads with call assets (Lesson 4.7).
+> - **Video action campaigns** were upgraded into **Demand Gen** in 2025, and standard **Display** campaigns are being moved into Demand Gen through 2026 and 2027 (Lessons 6.4 and 6.6).
+> - **Local Services Ads** in the US are moving into Performance Max from August 2026 (Lesson 6.8).
+>
+> The decision logic in this lesson (match the campaign to the job and to your conversion volume) is unchanged. Only some of the names on the menu changed.
+
+---
+
 ## 🎯 What You Will Learn
 
 - The difference between capturing demand and creating demand

@@ -11,6 +11,16 @@ Your account structure is clean. Now we protect it. A perfect account is worth n
 
 ---
 
+> 🆕 **Updated December 2026 — Policy and verification changes to know about.**
+>
+> - **Terms of Service, 1 July 2026:** Google's updated terms allow its automated features to generate and adjust ads, targets and landing pages from your inputs. **You remain responsible** for reviewing, approving or removing anything Google generates. This matters most for AI Max text customisation and PMax assets.
+> - **Limited ad serving** was expanded in August 2026. Google can restrict impressions for advertisers it does not yet consider qualified in certain industries, across Search, YouTube, Gmail, Play and Discover. Completing advertiser verification and building a clean history is the protection.
+> - **Healthcare and medicines policy** was updated several times in 2026 (April, July and November) with a further update scheduled for January 2027. Read the current policy page before launching in any health category; do not rely on what you learned before.
+> - **Financial services verification** became mandatory in more countries during 2026, especially across Europe.
+> - Google's policy change log is the source of truth: support.google.com/adspolicy, "Policy change log".
+
+---
+
 ## 🎯 What You Will Learn
 
 - The real reasons accounts get suspended, ranked by how common they are

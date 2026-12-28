@@ -8,6 +8,8 @@
 
 You built keywords and intent clusters manually. That works for 50 keywords. It does not work for a site with 40,000 product pages. This lesson solves that.
 
+> 🆕 **Updated December 2026 — Dynamic Search Ads are being upgraded to AI Max.** Google announced on 15 April 2026 that DSA is being retired. Creation of new DSA campaigns closes in **January 2027**, and remaining DSA campaigns are **automatically upgraded to AI Max for Search during February 2027** (the date was moved back from September 2026). Dynamic ad groups become standard ad groups, with all three AI Max features switched on, and your URL rules, page feeds and exclusions are carried across. The *ideas* in this lesson (page feeds, page exclusions, profit tiers, search term mining, keyword discovery) all still work, and they now work inside AI Max. Read the new section **"Moving From DSA to AI Max"** near the end before you build anything.
+
 ---
 
 ## 🎯 What You Will Learn
@@ -17,6 +19,7 @@ You built keywords and intent clusters manually. That works for 50 keywords. It 
 - Feed-driven DSA — the version most people do not know exists
 - How to control DSA so it does not waste money
 - When DSA still beats PMax in 2026
+- How to move DSA to AI Max before Google does it for you in February 2027
 
 ---
 
@@ -265,7 +268,39 @@ This is a really valuable secondary use, even for smaller advertisers.
 
 ---
 
+## Moving From DSA to AI Max
+
+**AI Max for Search** is a set of features you switch on inside a normal Search campaign. It left beta in April 2026, and it is what DSA becomes. It has three parts:
+
+| AI Max feature | What it does | The DSA idea it replaces |
+|---|---|---|
+| **Search term matching** | Matches your ads to relevant searches beyond your keywords, using your keywords, assets and landing pages | DSA's "match searches to my pages" |
+| **Text customisation** | Generates headlines and descriptions from your landing pages and assets | DSA's dynamic headline |
+| **Final URL expansion** | Sends people to the most relevant page on your site, within the URL rules you set | DSA's landing page choice |
+
+**What carries over in the automatic upgrade:** dynamic ad groups become standard ad groups, all three features are switched on, and your URL rules and page feeds become the URL inclusions and exclusions that control final URL expansion. Your negative keywords stay.
+
+**What does not carry over:** your judgement. The upgrade switches on text customisation by default. In healthcare, finance or legal advertising (Lesson 1.5), check that setting on the first day, add brand and text guidelines, and use URL exclusions to keep generated text away from pages with regulated claims.
+
+### Upgrade on your own terms
+
+Google shows a one-click upgrade banner in affected accounts. Do not just press it. Do this instead:
+
+1. **Export the DSA search terms report** for the last 90 days. Reporting changes after the upgrade, so keep your baseline.
+2. **Upgrade one campaign first**, ideally the discovery campaign, not the one carrying most revenue.
+3. **Check the three AI Max switches.** Keep search term matching on. Decide text customisation deliberately (off for regulated categories until reviewed). Keep final URL expansion on only if your page feed or URL exclusions are tight.
+4. **Re-apply the controls from this lesson:** page feed as the URL inclusion list, the same URL exclusions as negative dynamic targets, existing top keywords as negatives where you want the campaign to fill gaps, and your shared negative lists.
+5. **Compare two conversion cycles before and after** (Lesson 13.1), then upgrade the rest before February 2027.
+
+⚠️ **AI Max is not a free upgrade for budget-limited campaigns.** If a campaign already spends its full budget every day, AI Max has no room to find new searches. Fix the budget or the targets first.
+
+⚠️ **Keyword discovery still works.** AI Max search terms appear in the search terms report with their match source. The discovery-to-exact-match pipeline in this lesson works the same way.
+
+---
+
 ## 📖 Real-World Example: 41,000 Products, 200 Keywords
+
+*This example ran before the 2026 upgrade. Bilal later moved all three campaigns to AI Max: the page feed became the URL inclusion list, and the discovery pipeline continued unchanged.*
 
 Bilal's largest client was a UK industrial supplies distributor. Their catalogue had **41,000 products** across 340 categories.
 
@@ -378,6 +413,7 @@ Feed-driven DSA is one of the least widely used techniques in Google Ads, and on
 - Feed-driven DSA lets you control exactly which pages are eligible and target by profit tier.
 - Add your existing keywords as DSA negatives so DSA covers gaps rather than absorbing proven traffic.
 - DSA doubles as a permanent keyword discovery engine — mine the search terms and promote the winners.
+- DSA is upgraded to AI Max in February 2027. Upgrade one campaign yourself first, keep your page feed and exclusions, and decide text customisation deliberately.
 
 ---
 
@@ -388,6 +424,7 @@ Feed-driven DSA is one of the least widely used techniques in Google Ads, and on
 3. Have you excluded blog, careers and policy pages?
 4. Are your existing keywords added as DSA negatives?
 5. When did you last mine the DSA search terms report?
+6. Have you exported a DSA baseline and planned the AI Max upgrade before February 2027?
 
 ---
 

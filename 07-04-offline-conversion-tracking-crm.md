@@ -10,6 +10,14 @@ You understand the click-to-customer structure. This lesson is the practical bui
 
 ---
 
+> 🆕 **Updated December 2026 — Offline conversion uploads moved to the Data Manager API.**
+>
+> Since **15 June 2026**, new offline conversion import integrations must use the **Data Manager API** instead of the Google Ads API. Developer tokens that made no offline uploads in the first half of 2026 were not kept on the old method. If your CRM connector, Zapier step or custom script stopped uploading conversions in mid 2026, check this first.
+>
+> **You do not need to rebuild** if you upload by CSV, use a Data Manager connection inside Google Ads (for example Salesforce or HubSpot), or rely only on the Google tag. Google also now combines enhanced conversions for web and leads into one setting (Lesson 7.2).
+
+---
+
 ## 🎯 What You Will Learn
 
 - The universal field mapping every integration needs

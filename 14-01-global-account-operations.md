@@ -10,6 +10,12 @@ Currency and timezone are permanent choices. At global scale, that single fact d
 
 ---
 
+> 🆕 **Updated December 2026 — Language targeting may no longer be available in Search.**
+>
+> Industry sources reported in late September 2026 that campaign-level language targeting is being removed from Search and AI Max for Search campaigns, with Google using the language of the search and the user instead. Google had not published a full announcement when this course was updated. Check your own campaigns: if the Languages setting is missing, the advice in this lesson shifts further towards what it already says. **Keywords, ad copy and landing pages in the right language do the real work.** Language targeting still applies to other campaign types.
+
+---
+
 ## 🎯 What You Will Learn
 
 - The account structure decision for multi-country operations

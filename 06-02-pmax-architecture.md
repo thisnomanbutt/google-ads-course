@@ -10,6 +10,17 @@ Your feed is clean and tiered by profit. Now we build the campaign type that use
 
 ---
 
+> 🆕 **Updated December 2026 — Performance Max now gives you far more visibility and control.**
+>
+> - **Reporting:** a **channel performance report** (Search, Shopping, YouTube, Display, Discover, Gmail, Maps), a full **search terms report**, and asset-level performance.
+> - **Negative keywords:** PMax supports campaign-level negative keywords (reported limit up to 10,000 per campaign), not only account-level lists.
+> - **Channel prioritisation (from October 2026):** you can mark channels as High or Low priority and cap Low priority channels at a share of budget. New PMax campaigns can limit Display spend at setup.
+> - **Local Services Ads** are moving into PMax in the US (Lesson 6.8).
+>
+> The architecture principles here still apply. The difference is that many things this lesson calls "black box" can now be measured and partly controlled. Lesson 6.3 covers the controls.
+
+---
+
 ## 🎯 What You Will Learn
 
 - What PMax actually is, and what it is not

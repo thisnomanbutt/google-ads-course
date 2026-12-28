@@ -10,6 +10,12 @@ You now think like a CMO. You know your margin, your breakeven ROAS and your rea
 
 ---
 
+> 🆕 **Updated December 2026 — Ads now appear inside AI answers.**
+>
+> Google shows Search and Shopping ads inside **AI Overviews** and **AI Mode**. In October 2026 Google expanded these ads to more countries, reported to include Pakistan, India, Australia, Canada, Malaysia, Singapore and others, and added ads to follow-up questions in AI Mode in the US. Google says exact and phrase match keywords can qualify on clearly commercial searches, as well as broad match and AI Max. There is no opt-out and no separate report. The auction ideas in this lesson still apply, but more of your impressions now come from inside an answer rather than a list of results.
+
+---
+
 ## 🎯 What You Will Learn
 
 - What actually happens in the milliseconds after someone hits "search"

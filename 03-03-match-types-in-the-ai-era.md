@@ -17,6 +17,7 @@ You have a filtered, graded keyword list. Now we decide **how tightly** each key
 - The four conditions broad match needs to work
 - The control layers that keep broad match safe
 - Which match type to use at each stage of account maturity
+- What AI Max for Search adds on top of match types, and when to switch it on
 
 ---
 
@@ -115,6 +116,26 @@ Keeping broad match in its own campaign, with its own budget, contains any damag
 
 ### Layer 5: Location, language and schedule
 Basic settings that eliminate whole categories of irrelevant traffic before they cost anything.
+
+---
+
+## 🆕 AI Max for Search: One Step Beyond Broad Match
+
+> **Updated December 2026.** AI Max for Search left beta in April 2026 and is now the main way Google expands Search campaigns. In September 2026 Google automatically moved every campaign using the old **campaign-level broad match setting** or **automatically created assets** into AI Max, and Dynamic Search Ads follow in February 2027 (Lesson 9.2). Since August 2026 you cannot create those older settings at all.
+
+AI Max is not a fourth match type. It is a set of three switches inside a normal Search campaign:
+
+| Switch | What it does | Risk to watch |
+|---|---|---|
+| **Search term matching** | Shows your ads on relevant searches beyond your keywords, using your keywords, ads and landing pages as signals. Think of it as broad match without needing the keyword | Same as broad match: it needs the four conditions above |
+| **Text customisation** | Writes extra headlines and descriptions from your landing pages and assets | Generated wording you did not approve. Review it, and switch it off in regulated categories until checked |
+| **Final URL expansion** | Sends people to the page on your site that best fits their search | Traffic landing on blog or policy pages. Add URL exclusions |
+
+**If your campaign was upgraded in September 2026:** campaigns that used campaign-level broad match came across with search term matching **on**, and text customisation and final URL expansion **off**. Campaigns that used automatically created assets came across with search term matching and text customisation **on**. Open the AI Max panel in each upgraded campaign and confirm the switches are what you intend.
+
+**The rule for this course:** treat AI Max search term matching exactly like broad match. Only switch it on when all four conditions above are true, and read the search terms report (which now labels AI Max matches separately) every week for the first month. AI Max also does little in a campaign that is already limited by budget, because it has no spare budget to explore with.
+
+**Where AI Max ads can appear:** Google uses AI Max and broad match to place ads inside **AI Overviews and AI Mode** answers. In October 2026 Google said exact and phrase match keywords are eligible too on queries with clear commercial intent, and expanded these ads to more countries, Pakistan among them. There is no separate opt-out and no separate report yet.
 
 ---
 
@@ -280,6 +301,7 @@ Match type choice is where a lot of money is won and lost. The skill is knowing 
 - Broad match needs four conditions: accurate tracking, Smart Bidding, enough volume, strong negatives.
 - Your bid strategy target is a control layer. Tighten the target to restrict broad match reach.
 - Test broad match in a separate, budget-capped campaign, with an untouched control to compare against.
+- AI Max for Search (search term matching, text customisation, final URL expansion) replaced campaign-level broad match in September 2026. Treat it like broad match, and check its three switches in every campaign.
 
 ---
 
@@ -290,6 +312,7 @@ Match type choice is where a lot of money is won and lost. The skill is knowing 
 3. How many negative keywords does your account have? When did you last add any?
 4. If you tested broad match, would you have a clean control campaign to compare against?
 5. Which keywords should stay on exact match, and why?
+6. Which of your campaigns have AI Max switched on, and which of its three switches are on in each?
 
 ---
 

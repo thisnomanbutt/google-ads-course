@@ -10,6 +10,14 @@ Video builds memory. Display keeps you in view. It is the cheapest channel in Go
 
 ---
 
+> 🆕 **Updated December 2026 — Display campaigns are moving into Demand Gen.**
+>
+> During 2026 Google began moving standard Display campaigns into **Demand Gen**, with a migration tool that carries campaigns and their history across and automatic migration expected to continue into 2027. Check your account: if you see a migration banner, test the move on one campaign first. The defences in this lesson still apply after the move: placement exclusions, app exclusions, frequency caps and judging on real results, not clicks.
+>
+> Separately, from **February 2027** the old Display expansion behaviour inside Search campaigns ends and is replaced by channel prioritisation (Lesson 4.4).
+
+---
+
 ## 🎯 What You Will Learn
 
 - Why cold Display targeting fails for most advertisers

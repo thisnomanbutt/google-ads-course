@@ -10,6 +10,16 @@ Everything so far has been demand *capture* — meeting people who were already 
 
 ---
 
+> 🆕 **Updated December 2026 — Demand Gen absorbed two other campaign types.**
+>
+> - **Video action campaigns** were upgraded into Demand Gen in 2025.
+> - **Standard Display campaigns** are being moved into Demand Gen: Google provides a migration tool that carries campaigns and history across, with remaining campaigns expected to move automatically into 2027. Display Network inventory now sits inside Demand Gen.
+> - **New in 2026:** Google Maps inventory, AI-assisted campaign creation that copies settings and assets from a PMax campaign, channel prioritisation, seasonality adjustments (beta) and, for new video ads, overlay text switched on by default.
+>
+> The measurement warning in this lesson matters more than ever: judge Demand Gen over months and on incrementality, not on last-click after two weeks.
+
+---
+
 ## 🎯 What You Will Learn
 
 - What Demand Gen is and where the ads appear

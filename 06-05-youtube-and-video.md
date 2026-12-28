@@ -10,6 +10,12 @@ Demand Gen taught you that creative is the targeting. Now we go deeper into vide
 
 ---
 
+> 🆕 **Updated December 2026 — YouTube campaign types changed.**
+>
+> **Video action campaigns** were upgraded into **Demand Gen** during 2025. If this lesson or an older guide tells you to build a video action campaign, build a Demand Gen campaign with video ads instead (Lesson 6.4). Reach and awareness video campaigns are unaffected. Industry reports also say YouTube responsive ads require a business name and logo from October 2026.
+
+---
+
 ## 🎯 What You Will Learn
 
 - Every YouTube ad format, and what each is for

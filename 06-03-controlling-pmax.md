@@ -10,6 +10,17 @@ Your PMax campaign is built properly. Now we stop it taking credit for work your
 
 ---
 
+> 🆕 **Updated December 2026 — New PMax controls in 2025–2026.**
+>
+> - **Campaign-level negative keywords** (reported up to 10,000 per campaign) and brand exclusions. You can now block clearly wrong searches without an account-level list.
+> - **Search terms and channel performance reports**, so you can see where spend goes before deciding what to block.
+> - **Channel prioritisation and budget allocation** (rolling out from 15 October 2026): set channels to High or Low priority, and cap Low priority channels as a percentage of daily budget. A 0% cap stops spend on that channel. This is the first real way to stop PMax drifting into Display.
+> - **Reporting label change:** the API stopped reporting PMax spend as "Cross-network" in late 2026 and now reports the specific channel. Update any script or Looker Studio filter that used that label.
+>
+> The caution in this lesson still applies: block what is clearly wrong and leave PMax room to work.
+
+---
+
 ## 🎯 What You Will Learn
 
 - Why PMax absorbs brand traffic, and what that costs you

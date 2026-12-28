@@ -10,6 +10,16 @@ Your campaign has finished learning and is producing conversions at a stable cos
 
 ---
 
+> 🆕 **Updated December 2026 — Three bidding changes from 2026.**
+>
+> - **17 August 2026, budget-limited campaigns:** when a Target CPA or Target ROAS campaign is limited by budget, Google now bids to reach your target rather than to beat it. Many accounts saw spend rise and average CPA move up towards the target. There is no opt-out. If you were relying on the old "beat the target" behaviour, set the target you actually want.
+> - **Smart Bidding Exploration:** lets Target ROAS campaigns (Search, and Shopping and PMax) temporarily accept a lower ROAS, with a tolerance of up to 30%, to find new searches. Use it deliberately, in a test, not by default.
+> - **Promotion mode (beta):** for sales lasting 3 to 14 days, Target ROAS campaigns can ramp spend up faster on promotion dates. It works at campaign level only, not with portfolio strategies or shared budgets.
+>
+> Also see the learning phase note in Lesson 5.2.
+
+---
+
 ## 🎯 What You Will Learn
 
 - What a target actually does to Google's behaviour

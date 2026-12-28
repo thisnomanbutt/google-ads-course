@@ -8,12 +8,14 @@
 
 You built a complete campaign that sends people to a website. But many of your best customers do not want a website. They want to phone you.
 
+> 🆕 **Updated December 2026 — call-only ads are being retired.** Google announced on 3 October 2025 that call ads (call-only ads) are being deprecated. You have not been able to create new ones since **February 2026**, and existing call-only ads stop receiving impressions in **February 2027**. The replacement is a normal **responsive search ad with a call asset**, in a campaign built around calls. Everything this lesson teaches about schedules, call length, tracking and listening still applies. Only the ad format changed, and this lesson now teaches the replacement.
+
 ---
 
 ## 🎯 What You Will Learn
 
 - The three ways to get phone calls from Google Ads
-- When a call-only ad beats a normal ad
+- When a call-first campaign beats a website-first one, now that call-only ads are retired
 - How to track calls properly, so you know which ones came from ads
 - How to stop paying for calls that are worth nothing
 - Why calls matter more in Pakistan than most courses admit
@@ -61,18 +63,25 @@ Free first consultation. No hidden costs.
 
 Covered in Lesson 4.2 alongside the other assets.
 
-### 2. Call-only ads
+### 2. Call-first campaigns (the replacement for call-only ads)
 
-An ad with **no website link at all**. Tapping anywhere on the ad starts a phone call.
+Until 2026 there was a separate **call-only ad**: no website link, and tapping anywhere started a phone call. Google stopped new ones in February 2026 and switches off the rest in February 2027.
+
+The replacement is a **call-first campaign**: a normal Search campaign, with responsive search ads written to make people phone, a call asset on every ad, and calls set as the main conversion goal.
 
 ```
-📞 Call Emergency Plumber Lahore
+Emergency Plumber Lahore — 45 Min Arrival
 ─────────────────────────────────────
-042-XXX-XXXX
-Open now. 45-minute arrival. Call today.
+plumberlahore.pk/emergency
+Open now. Fixed price quoted on the call.
+📞 Call 042-XXX-XXXX          ← the call asset, shown prominently on mobile
 ```
+
+**The difference from call-only ads:** the person can call *or* visit your site. On mobile the call button is the most prominent action. On desktop, where few people phone from an ad, the same ad still brings website visits instead of being wasted.
 
 ✅ **Use when:** the person needs to talk, urgently, on a phone.
+
+⚠️ **Still running old call-only ads?** Build the call-first replacement now, run both for two to four weeks, then pause the old ad once the new one is converting. Do not wait for February 2027, when Google switches them off for you and your call volume drops overnight.
 
 ### 3. Calls from your website
 
@@ -82,9 +91,9 @@ Someone clicks your ad, lands on your site, then phones the number on the page.
 
 ---
 
-## When to Use Call-Only Ads
+## When to Build a Call-First Campaign
 
-**Call-only ads work brilliantly in some situations and waste money in others.**
+**Call-first campaigns work brilliantly in some situations and waste money in others.**
 
 ### ✅ Strong fit
 
@@ -108,33 +117,43 @@ Someone clicks your ad, lands on your site, then phones the number on the page.
 
 ### The one rule that decides it
 
-> **Do not run call-only ads unless someone will actually answer the phone.**
+> **Do not run a call-first campaign unless someone will actually answer the phone.**
 
 ⚠️ **This sounds obvious. It is broken constantly.** Ads run at 9pm, or during Friday prayers, or when the one person who answers is with a patient. You pay for the call, nobody picks up, and that customer goes to a competitor — permanently.
 
 ---
 
-## Building a Call-Only Campaign
+## Building a Call-First Campaign
 
-### Step 1: Campaign type
+### Step 1: Campaign type and goal
 
-Create a **Search** campaign. In the settings, choose the goal that focuses on phone calls, and select **call ads** as the ad type.
+Create a **Search** campaign. Choose the goal that focuses on phone calls, and make **calls from ads** (and, if you track them, **calls from your website**) the primary conversion actions for this campaign. The ad type is a normal **responsive search ad**. The call-ads option no longer exists for new ads.
 
-### Step 2: The ad itself
+### Step 2: The call asset
 
-Call-only ads have fewer parts than a normal ad.
+Add a **call asset** at campaign level, so it appears on every ad in this campaign.
 
-| Part | Limit | What to write |
-|---|---|---|
-| **Business name** | Short | Your real business name |
-| **Phone number** | — | The number that will be dialled |
-| **Headline 1** | 30 characters | What you do + where |
-| **Headline 2** | 30 characters | Why call now |
-| **Description 1** | 90 characters | The offer and reassurance |
-| **Description 2** | 90 characters | Hours, speed, proof |
-| **Verification URL** | — | A page on your site showing the same number |
+| Setting | What to set |
+|---|---|
+| **Phone number** | The number that will be dialled, and that appears on your website |
+| **Call reporting** | On, so Google can measure calls through a forwarding number |
+| **Conversion action** | Calls from ads, with your minimum call length (Step 5) |
+| **Asset schedule** | The hours a human answers (Step 4) |
 
-⚠️ **The verification URL matters.** The phone number on your ad must also appear on that page. If it does not, Google may disapprove the ad. This is a common reason call ads get rejected.
+⚠️ **The number must also appear on your website.** Google checks that the phone number belongs to the advertiser. A number that appears nowhere on your landing page is a common reason call assets are disapproved.
+
+### Step 2b: The responsive search ad
+
+Write a normal RSA (Lesson 4.1), but make the call the obvious next step.
+
+| Part | What to write |
+|---|---|
+| **Headlines** | What you do + where, why call now, "Talk to a Plumber in 60 Seconds", "Open Now" |
+| **Pinned headline (optional)** | Pin a "Call Now" style headline to position 1 or 2 if calls are the only goal |
+| **Descriptions** | The offer, reassurance, hours, speed and proof |
+| **Final URL** | A fast mobile page with the number at the top, for people who tap through instead of calling |
+
+**Tip:** if almost all your value comes from mobile calls, use the device report after two weeks. You may need a negative bid adjustment on desktop, because the call-only format used to filter desktop out for you and a responsive search ad does not.
 
 ### Step 3: Write for someone about to phone you
 
@@ -267,12 +286,12 @@ Each of those was someone in pain, at night, who had chosen her clinic and got n
 
 ### What he built
 
-**1. Fixed the schedule.** Call assets and a new call-only campaign restricted to genuinely staffed hours.
+**1. Fixed the schedule.** Call assets and a new call-first campaign restricted to genuinely staffed hours.
 
-**2. Built a call-only campaign** for urgent searches only:
+**2. Built a call-first campaign** for urgent searches only. It used responsive search ads with a scheduled call asset and calls as the primary conversion. (This example first ran with a call-only ad; Bilal rebuilt it in this format in 2026 when Google retired call-only ads, and results held.)
 
 ```
-Campaign: Call Only | Lahore | Urgent Dental
+Campaign: Call First | Lahore | Urgent Dental
 Keywords: emergency dentist lahore, tooth pain tonight,
           dentist open now, severe toothache
 Schedule: 09:00–20:00 Mon–Sat, Friday break 12:30–14:30
@@ -319,7 +338,7 @@ Call campaigns are simple to build and easy to run badly. The skill is in the sc
 
 ## 📌 Key Takeaways
 
-- Three ways to get calls: call assets on normal ads, call-only ads, and calls from your website.
+- Three ways to get calls: call assets on normal ads, call-first campaigns (the replacement for call-only ads, retired in February 2027), and calls from your website.
 - Never run call ads at hours when nobody will answer. An unanswered call is worse than no click.
 - Set a minimum call length so wrong numbers stop counting as conversions.
 - Website call tracking is skipped by most advertisers, which makes a large share of their results invisible.
@@ -357,7 +376,7 @@ b) Google sees a click with no conversion, and learns that keyword does not work
 c) It counts as two conversions
 d) The call fails
 
-**4. When is a call-only ad a poor choice?**
+**4. When is a call-first campaign a poor choice?**
 a) Emergency plumbing
 b) When nobody answers the phone, or the product is cheap
 c) Dental clinics
@@ -388,7 +407,7 @@ Check whether a business is losing calls.
 
 Build a complete call measurement system.
 
-- Map every route a call can arrive by: call-only ads, call assets, the website number, WhatsApp, Google Business Profile. Work out which of them you can currently measure, and which are invisible.
+- Map every route a call can arrive by: any remaining call-only ads (and the date you will replace them), call assets, the website number, WhatsApp, Google Business Profile. Work out which of them you can currently measure, and which are invisible.
 - Set a minimum call length derived from real data, not a guess: pull the length of twenty calls that became customers and twenty that did not, and find where the line sits.
 - Design the out-of-hours plan. Every hour your ads are off is demand going to a competitor. Decide whether that is answered by WhatsApp, a call-back form, or an answering service, and cost it out.
 - Listen to twenty calls and build two documents: the **three questions every caller asks** (these belong in your ad copy and landing page), and the **points where your team loses people** (this is a training problem, not an advertising one).

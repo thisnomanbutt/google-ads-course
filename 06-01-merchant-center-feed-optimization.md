@@ -10,6 +10,15 @@ You control bidding. Now we expand beyond Search — starting with the foundatio
 
 ---
 
+> 🆕 **Updated December 2026 — Merchant Center changes.**
+>
+> - **Content API for Shopping** was sunset in August 2026 (errors from 1 September). Any feed tool or plugin that used it must now use the **Merchant API**. If your products stopped updating in September 2026, check this first.
+> - **Image size:** reported to require at least **500 x 500 pixels** for product images from 31 January 2027, with automatic upscaling off by default.
+> - **Pickup attributes:** in the UK, Switzerland and the EEA, `pickup_cost` and `minimum_order_value` are required where pickup is offered (from 30 September 2026).
+> - **AI Max for Shopping** and Merchant Center product videos were announced in 2026. The feed quality work in this lesson matters even more, because these features read from your feed.
+
+---
+
 ## 🎯 What You Will Learn
 
 - Why the feed matters more than bids in Shopping

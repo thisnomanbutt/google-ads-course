@@ -10,6 +10,16 @@ You can reach the right people across every Google channel. This lesson covers a
 
 ---
 
+> 🆕 **Updated December 2026 — Local Services Ads are moving into Performance Max (US first).**
+>
+> From **August 2026** Google began moving US Local Services Ads into **Performance Max** with pay-per-lead pricing, starting with home and storefront categories and with service-area businesses following in late 2026 and into 2027. Accounts can get as little as two weeks' notice. **Performance reporting does not carry across, so download your LSA lead and performance history now.**
+>
+> Industry reports also say that from 1 October 2026 LSA bills some missed calls held over 20 seconds during business hours, and some follow-up calls within 15 days. Check your lead reports and dispute invalid leads promptly.
+>
+> The principles in this lesson still matter after the move: Google Business Profile quality, reviews, response speed and honest lead qualification are what drive results.
+
+---
+
 ## 🎯 What You Will Learn
 
 - What Local Services Ads are, and how they differ from normal Google Ads

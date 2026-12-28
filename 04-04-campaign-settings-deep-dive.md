@@ -10,6 +10,15 @@ Your ads are written. Now we go through the settings screen — where three defa
 
 ---
 
+> 🆕 **Updated December 2026 — Several settings in this lesson have changed.**
+>
+> - **Display Network and Search Partners:** from October 2026 Google is rolling out **channel prioritisation and budget allocation**. Instead of a simple on/off, you can mark Google Search partners and the Display Network as High or Low priority and cap Low priority channels at a percentage of daily budget. In **February 2027** the old Display expansion behaviour in Search campaigns ends. To keep Display truly out of a Search campaign, keep it off, or set it to Low priority with a 0% allocation. The advice in this lesson (keep Display out of Search) still stands.
+> - **AI Max panel:** Search campaigns now have an AI Max section. The old campaign-level broad match setting was retired in September 2026. Google Ads Editor 2.14 (November 2026) turns AI Max, text automation and final URL expansion **on** for new Search campaigns. Check them on every new build (Lesson 3.3).
+> - **Languages:** industry sources reported in late September 2026 that campaign-level language targeting is being removed from Search and AI Max campaigns, with Google relying on the language of the search instead. If the Languages setting has disappeared from your Search campaign, that is why. Ad copy and keywords in the right language now do all the work.
+> - **Learning phase:** see the note in Lesson 5.2.
+
+---
+
 ## 🎯 What You Will Learn
 
 - The three default settings you must change on every campaign
@@ -113,7 +122,7 @@ Not ÷ 30. The 30.4 matters over a year.
 
 ### The learning phase and budget
 
-⚠️ **Do not change budgets during the learning phase** (roughly the first 1–2 weeks of a new campaign or bid strategy). Every significant change restarts learning.
+⚠️ **Avoid changing budgets in the first 1–2 weeks of a new campaign or bid strategy.** Google said in 2026 that budget and target changes no longer formally restart learning, but large changes still move results for several days and make the data hard to read (Lesson 5.2).
 
 **Rule for changes:** adjust budgets by no more than **20–30% at a time**, and wait a week between changes. Large jumps destabilise Smart Bidding.
 

@@ -10,6 +10,13 @@ You can find your way around the screen. Now we fix the vocabulary, so nothing l
 
 ---
 
+> 🆕 **Updated December 2026 — Two definitions have moved.**
+>
+> - **Learning phase:** Google now describes Smart Bidding learning as lasting **up to about 7 days**, and says routine budget and target changes no longer restart it. Google's own guidance (December 2026) is still to **judge results over two conversion cycles or two weeks, whichever is longer**. So the practical advice in this lesson, wait about two weeks before judging a change, still stands.
+> - **AI Max for Search:** a set of three switches inside a Search campaign (search term matching, text customisation, final URL expansion). It replaced the campaign-level broad match setting and automatically created assets in September 2026, and replaces Dynamic Search Ads in February 2027. See Lesson 3.3.
+
+---
+
 ## 🎯 What You Will Learn
 
 - The 30 words that appear again and again in this course

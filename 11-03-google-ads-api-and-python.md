@@ -10,6 +10,15 @@ Scripts run inside Google Ads and are excellent for monitoring. The API runs out
 
 ---
 
+> 🆕 **Updated December 2026 — API changes to know.**
+>
+> - **Release rhythm:** since late 2025 the Google Ads API releases a minor version roughly every month, with four major versions a year and about one year of support each. In 2026: v23 (January), v24 (April), v25 (July) and v26 (October). v23 sunsets in February 2027.
+> - **Conversions and Customer Match:** new offline conversion, enhanced conversions for leads and Customer Match integrations must use the **Data Manager API**, not the Google Ads API (Lessons 7.2, 7.4 and 6.7).
+> - **Security:** from August 2026, creating new OAuth refresh tokens reportedly requires a passkey on the Google account. Existing tokens keep working, and service accounts are exempt.
+> - **Retired entities:** campaign-level broad match and automatically created assets were removed from new API versions after the AI Max migration (September 2026).
+
+---
+
 ## 🎯 What You Will Learn
 
 - When to use the API rather than a script

@@ -10,6 +10,16 @@ You know that daily budgets can vary up to 2× and are capped monthly. At high s
 
 ---
 
+> 🆕 **Updated December 2026 — New budget tools from 2026.**
+>
+> - **Campaign total budgets** (open beta from January 2026): set one total for a flight of 3 to 90 days on Search, Shopping and PMax, and Google paces it for you. Useful for promotions and fixed-budget clients.
+> - **Channel budget allocation** (from October 2026): cap the share of daily budget that Low priority channels such as Display can use (Lesson 4.4).
+> - **Promotion mode** (beta) for short sales, and the August 2026 change that makes budget-limited Target CPA and Target ROAS campaigns spend more fully (Lesson 5.3).
+>
+> Google can still spend up to twice the daily budget on a single day. Monthly pacing models in this lesson remain the control.
+
+---
+
 ## 🎯 What You Will Learn
 
 - Why pacing matters more as budgets grow

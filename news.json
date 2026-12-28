@@ -1,5 +1,5 @@
 {
-  "reviewedTo": "2026-09-15",
+  "reviewedTo": "2026-12-23",
   "note": "Announcements marked Google Ads, Ads API, Marketing Platform or Google Search are pulled straight from Google's official feeds once a day. Entries marked Course notes are written by hand and link to the lessons they affect. Always open the official link before acting on anything here.",
   "sources": [
     {
@@ -285,6 +285,214 @@
       "live": true
     },
     {
+      "id": "ai-mode-ads-expansion-2026",
+      "date": "2026-10",
+      "type": "new",
+      "title": "Ads in AI Overviews and AI Mode expand to more countries",
+      "body": "Google expanded ads inside AI Overviews and AI Mode in October 2026, reported to include Pakistan, India, Australia, Canada, Malaysia and Singapore, and added ads to follow-up questions in AI Mode in the US. Exact and phrase match can qualify on clearly commercial searches, as well as broad match and AI Max. There is no opt-out and no separate report.",
+      "lessons": [
+        "01-01-auction-system-deconstructed.md",
+        "03-03-match-types-in-the-ai-era.md",
+        "03-01-search-intent-spectrum.md"
+      ],
+      "source": {
+        "label": "Ads & Commerce blog",
+        "url": "https://blog.google/products/ads-commerce/"
+      }
+    },
+    {
+      "id": "channel-prioritization-2026",
+      "date": "2026-10",
+      "type": "new",
+      "title": "Channel prioritisation and budget allocation for Search, Shopping, PMax and Demand Gen",
+      "body": "Announced 14 October 2026 and rolling out progressively from 15 October. Channels such as Search partners and the Display Network can be set to High or Low priority, and Low priority channels capped at a percentage of daily budget (0% stops spend). From February 2027 the old Display expansion behaviour inside Search campaigns ends. Demand Gen gets prioritisation only.",
+      "lessons": [
+        "04-04-campaign-settings-deep-dive.md",
+        "06-02-pmax-architecture.md",
+        "06-03-controlling-pmax.md",
+        "06-06-display-and-remarketing.md",
+        "10-02-budget-pacing-models.md"
+      ],
+      "source": {
+        "label": "Ads & Commerce blog",
+        "url": "https://blog.google/products/ads-commerce/channel-prioritization-budget-allocation/"
+      }
+    },
+    {
+      "id": "ai-max-auto-upgrade-2026",
+      "date": "2026-09",
+      "type": "merged",
+      "title": "Campaign-level broad match and automatically created assets upgraded to AI Max",
+      "body": "From 1 to 30 September 2026 Google automatically moved Search campaigns using the campaign-level broad match setting or automatically created assets into AI Max for Search. Broad match campaigns came across with search term matching on, and text customisation and final URL expansion off. Automatically created assets campaigns came across with search term matching and text customisation on. The old settings could not be created after 3 August 2026.",
+      "lessons": [
+        "03-03-match-types-in-the-ai-era.md",
+        "04-04-campaign-settings-deep-dive.md",
+        "04-01-responsive-search-ads-framework.md",
+        "11-03-google-ads-api-and-python.md"
+      ],
+      "source": {
+        "label": "Google Ads Developer blog",
+        "url": "https://developers.google.com/ads/blog/posts/2026/08/migrate-campaign-level-broad-match-and"
+      }
+    },
+    {
+      "id": "language-targeting-search-2026",
+      "date": "2026-09",
+      "type": "changed",
+      "title": "Language targeting reported removed from Search and AI Max campaigns",
+      "body": "Industry sources reported in late September 2026 that campaign-level language targeting is being removed from Search and AI Max for Search, with Google relying on the language of the search instead. Google had not published a full announcement by December 2026. Check your own campaigns.",
+      "lessons": [
+        "14-01-global-account-operations.md",
+        "04-04-campaign-settings-deep-dive.md"
+      ],
+      "source": {
+        "label": "Google Ads Help Centre",
+        "url": "https://support.google.com/google-ads"
+      }
+    },
+    {
+      "id": "bidding-changes-2026",
+      "date": "2026-08",
+      "type": "changed",
+      "title": "Budget-limited Target CPA and Target ROAS now aim at the target, not beyond it",
+      "body": "From 17 August 2026, Target CPA and Target ROAS campaigns that are limited by budget bid to reach your target rather than beat it, so they spend the budget more fully. There is no opt-out. Also in 2026: Smart Bidding Exploration (ROAS tolerance up to 30%), Promotion mode in beta for sales of 3 to 14 days, and Google describing learning as lasting up to about 7 days, not restarted by budget or target changes.",
+      "lessons": [
+        "05-03-tcpa-and-troas.md",
+        "05-02-max-conversions-and-learning-phase.md",
+        "02-00-words-you-need-to-know.md",
+        "11-01-how-smart-bidding-thinks.md"
+      ],
+      "source": {
+        "label": "Google Ads Help Centre",
+        "url": "https://support.google.com/google-ads"
+      }
+    },
+    {
+      "id": "lsa-to-pmax-2026",
+      "date": "2026-08",
+      "type": "merged",
+      "title": "Local Services Ads moving into Performance Max in the US",
+      "body": "From August 2026 Google began moving US Local Services Ads into Performance Max with pay-per-lead pricing, home and storefront categories first, service-area businesses later in 2026 and into 2027. Performance reporting does not carry across: download your LSA history before your account moves.",
+      "lessons": [
+        "06-08-local-services-ads.md",
+        "06-02-pmax-architecture.md"
+      ],
+      "source": {
+        "label": "Google Ads Help Centre",
+        "url": "https://support.google.com/google-ads"
+      }
+    },
+    {
+      "id": "content-api-sunset-2026",
+      "date": "2026-08",
+      "type": "sunset",
+      "title": "Content API for Shopping sunset; feeds must use the Merchant API",
+      "body": "The Content API for Shopping was sunset in August 2026, with errors from 1 September. Feed tools and plugins must use the Merchant API. If products stopped updating in September 2026, check this first.",
+      "lessons": [
+        "06-01-merchant-center-feed-optimization.md",
+        "06-09-standard-shopping-campaigns.md"
+      ],
+      "source": {
+        "label": "Google Ads API release notes",
+        "url": "https://developers.google.com/google-ads/api/docs/release-notes"
+      }
+    },
+    {
+      "id": "terms-and-limited-serving-2026",
+      "date": "2026-07",
+      "type": "policy",
+      "title": "New terms make advertisers responsible for AI-generated ads; limited ad serving expanded",
+      "body": "Google's updated Terms of Service (1 July 2026) let automated features generate ads, targets and landing pages from your inputs, and keep you responsible for reviewing them. In August 2026 limited ad serving was expanded to restrict impressions for advertisers not yet considered qualified in certain industries. Healthcare and medicines policy was updated in April, July and November 2026, with another update due January 2027.",
+      "lessons": [
+        "01-05-policy-and-survival.md"
+      ],
+      "source": {
+        "label": "Advertising Policies Help",
+        "url": "https://support.google.com/adspolicy/topic/16794025"
+      }
+    },
+    {
+      "id": "data-manager-2026",
+      "date": "2026-06",
+      "type": "changed",
+      "title": "Offline conversions and enhanced conversions for leads moved to the Data Manager API",
+      "body": "Since 15 June 2026 new offline conversion and enhanced conversions for leads integrations must use the Data Manager API, not the Google Ads API. Enhanced conversions for web and for leads were combined into a single setting during 2026. New Customer Match API integrations were reported to move to Data Manager from 1 April 2026. CSV uploads, the Google tag and Data Manager connections inside Google Ads are unaffected.",
+      "lessons": [
+        "07-02-enhanced-conversions-for-leads.md",
+        "07-04-offline-conversion-tracking-crm.md",
+        "06-07-audiences.md",
+        "12-01-first-party-data-strategy.md",
+        "11-03-google-ads-api-and-python.md"
+      ],
+      "source": {
+        "label": "Google Ads Help Centre",
+        "url": "https://support.google.com/google-ads/answer/2998031"
+      }
+    },
+    {
+      "id": "display-to-demand-gen-2026",
+      "date": "2026-06",
+      "type": "merged",
+      "title": "Display campaigns moving into Demand Gen",
+      "body": "Google began moving standard Display campaigns into Demand Gen in 2026, with a migration tool that keeps history and automatic migration expected into 2027. Video action campaigns had already been upgraded into Demand Gen in 2025. Demand Gen also gained Google Maps inventory and AI-assisted creation from PMax campaigns.",
+      "lessons": [
+        "06-06-display-and-remarketing.md",
+        "06-04-demand-gen.md",
+        "06-05-youtube-and-video.md",
+        "01-02-full-funnel-stack-goal-maturity-matrix.md"
+      ],
+      "source": {
+        "label": "Ads & Commerce blog",
+        "url": "https://blog.google/products/ads-commerce/"
+      }
+    },
+    {
+      "id": "dsa-to-ai-max-2026",
+      "date": "2026-04",
+      "type": "sunset",
+      "title": "Dynamic Search Ads upgrade to AI Max in February 2027",
+      "body": "Announced 15 April 2026; the date was moved on 11 June 2026. New DSA creation closes around January 2027 and remaining DSA campaigns are upgraded automatically to AI Max for Search during February 2027. Dynamic ad groups become standard ad groups with all three AI Max features on; URL rules and page feeds carry across. AI Max for Search left beta at the same time.",
+      "lessons": [
+        "09-02-dynamic-search-ads.md",
+        "03-03-match-types-in-the-ai-era.md",
+        "01-02-full-funnel-stack-goal-maturity-matrix.md"
+      ],
+      "source": {
+        "label": "Ads & Commerce blog",
+        "url": "https://blog.google/products/ads-commerce/dsa-upgrade-to-ai-max-2026/"
+      }
+    },
+    {
+      "id": "call-only-ads-retired",
+      "date": "2026-02",
+      "type": "sunset",
+      "title": "Call-only ads can no longer be created; they stop serving in February 2027",
+      "body": "Announced 3 October 2025. New call ads (call-only ads) could not be created from February 2026, and existing ones stop receiving impressions in February 2027. The replacement is a responsive search ad with a call asset, in a campaign built around calls.",
+      "lessons": [
+        "04-07-call-campaigns.md",
+        "01-02-full-funnel-stack-goal-maturity-matrix.md"
+      ],
+      "source": {
+        "label": "Google Ads Help Centre",
+        "url": "https://support.google.com/google-ads"
+      }
+    },
+    {
+      "id": "pmax-controls-2025",
+      "date": "2025-06",
+      "type": "new",
+      "title": "Performance Max gets channel reporting, search terms and campaign negatives",
+      "body": "During 2025 PMax gained a channel performance report, a full search terms report, asset-level reporting and campaign-level negative keywords (reported up to 10,000 per campaign). Much of what used to be a black box can now be measured and partly controlled.",
+      "lessons": [
+        "06-02-pmax-architecture.md",
+        "06-03-controlling-pmax.md"
+      ],
+      "source": {
+        "label": "Google Ads Help Centre",
+        "url": "https://support.google.com/google-ads"
+      }
+    },
+    {
       "id": "ai-overviews",
       "date": "2024-05",
       "type": "changed",
@@ -422,7 +630,7 @@
       }
     }
   ],
-  "updated": "2026-12-28T13:54:22.213Z",
+  "updated": "2026-12-28T16:26:40.000Z",
   "feeds": [
     {
       "source": "Google Ads",
